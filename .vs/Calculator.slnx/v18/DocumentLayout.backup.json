@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\denis\\OneDrive\\Desktop\\41P\\testir\\calcul\\Calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8614B33-5231-FF7F-FD73-74E6FE7451F3}|CalculatorTest\\CalculatorTest.csproj|c:\\users\\denis\\onedrive\\desktop\\41p\\testir\\calcul\\calculator\\calculatortest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8614B33-5231-FF7F-FD73-74E6FE7451F3}|CalculatorTest\\CalculatorTest.csproj|solutionrelative:calculatortest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{054F7CB1-05A9-D89F-46D4-3FD428208C29}|Calculator\\Calculator.csproj|c:\\users\\denis\\onedrive\\desktop\\41p\\testir\\calcul\\calculator\\calculator\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{054F7CB1-05A9-D89F-46D4-3FD428208C29}|Calculator\\Calculator.csproj|solutionrelative:calculator\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{054F7CB1-05A9-D89F-46D4-3FD428208C29}|Calculator\\Calculator.csproj|c:\\users\\denis\\onedrive\\desktop\\41p\\testir\\calcul\\calculator\\calculator\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{054F7CB1-05A9-D89F-46D4-3FD428208C29}|Calculator\\Calculator.csproj|solutionrelative:calculator\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\denis\\OneDrive\\Desktop\\41P\\testir\\calcul\\Calculator\\CalculatorTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "CalculatorTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\denis\\OneDrive\\Desktop\\41P\\testir\\calcul\\Calculator\\CalculatorTest\\UnitTest1.cs",
+              "RelativeToolTip": "CalculatorTest\\UnitTest1.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAUwIwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T22:25:11.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\denis\\OneDrive\\Desktop\\41P\\testir\\calcul\\Calculator\\Calculator\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Calculator\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\denis\\OneDrive\\Desktop\\41P\\testir\\calcul\\Calculator\\Calculator\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "Calculator\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAQwLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T21:56:57.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\denis\\OneDrive\\Desktop\\41P\\testir\\calcul\\Calculator\\Calculator\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "Calculator\\Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\denis\\OneDrive\\Desktop\\41P\\testir\\calcul\\Calculator\\Calculator\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "Calculator\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T21:56:36.559Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

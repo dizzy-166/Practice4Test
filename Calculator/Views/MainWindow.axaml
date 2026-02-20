@@ -1,0 +1,76 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Calculator.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Calculator.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Calculator">
+
+    <Design.DataContext>
+        <vm:MainWindowViewModel/>
+    </Design.DataContext>
+
+    <Window.Styles>
+        <Style Selector="Button">
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Padding" Value="8"/>
+        </Style>
+    </Window.Styles>
+
+    <Grid RowDefinitions="Auto,Auto,*" Margin="12">
+        <Border Grid.Row="0" Background="#222" CornerRadius="8" Padding="12" Margin="0,0,0,12">
+            <TextBlock Text="{Binding DisplayText}"
+                       FontSize="42"
+                       HorizontalAlignment="Right"
+                       VerticalAlignment="Center"
+                       Foreground="White"
+                       TextWrapping="NoWrap"
+                       TextTrimming="CharacterEllipsis"/>
+        </Border>
+
+        <TextBlock Grid.Row="1"
+                   Text="{Binding History}"
+                   FontSize="16"
+                   Foreground="#AAA"
+                   HorizontalAlignment="Right"
+                   Margin="0,0,0,8"
+                   TextWrapping="NoWrap"/>
+
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*,*" RowDefinitions="*,*,*,*,*">
+
+            <Button Grid.Row="0" Grid.Column="0" Content="C"   Command="{Binding ClearCommand}"/>
+            <Button Grid.Row="0" Grid.Column="1" Content="±"   Command="{Binding NegateCommand}"/>
+            <Button Grid.Row="0" Grid.Column="2" Content="%"   Command="{Binding PercentCommand}"/>
+            <Button Grid.Row="0" Grid.Column="3" Content="÷"   Command="{Binding OperationCommand}" CommandParameter="/"/>
+
+            <Button Grid.Row="1" Grid.Column="0" Content="7"   Command="{Binding NumberCommand}"   CommandParameter="7"/>
+            <Button Grid.Row="1" Grid.Column="1" Content="8"   Command="{Binding NumberCommand}"   CommandParameter="8"/>
+            <Button Grid.Row="1" Grid.Column="2" Content="9"   Command="{Binding NumberCommand}"   CommandParameter="9"/>
+            <Button Grid.Row="1" Grid.Column="3" Content="×"   Command="{Binding OperationCommand}" CommandParameter="*"/>
+
+            <Button Grid.Row="2" Grid.Column="0" Content="4"   Command="{Binding NumberCommand}"   CommandParameter="4"/>
+            <Button Grid.Row="2" Grid.Column="1" Content="5"   Command="{Binding NumberCommand}"   CommandParameter="5"/>
+            <Button Grid.Row="2" Grid.Column="2" Content="6"   Command="{Binding NumberCommand}"   CommandParameter="6"/>
+            <Button Grid.Row="2" Grid.Column="3" Content="-"   Command="{Binding OperationCommand}" CommandParameter="-"/>
+
+            <Button Grid.Row="3" Grid.Column="0" Content="1"   Command="{Binding NumberCommand}"   CommandParameter="1"/>
+            <Button Grid.Row="3" Grid.Column="1" Content="2"   Command="{Binding NumberCommand}"   CommandParameter="2"/>
+            <Button Grid.Row="3" Grid.Column="2" Content="3"   Command="{Binding NumberCommand}"   CommandParameter="3"/>
+            <Button Grid.Row="3" Grid.Column="3" Content="+"   Command="{Binding OperationCommand}" CommandParameter="+"/>
+
+            <Button Grid.Row="4" Grid.Column="0" Content="0"   Command="{Binding NumberCommand}"   CommandParameter="0" Grid.ColumnSpan="2"/>
+            <Button Grid.Row="4" Grid.Column="2" Content="."   Command="{Binding DotCommand}"/>
+            <Button Grid.Row="4" Grid.Column="3" Content="="   Command="{Binding EqualsCommand}" Background="#FF9500" Foreground="White"/>
+
+            <Button Grid.Row="0" Grid.Column="4" Content="√"   Command="{Binding UnaryCommand}" CommandParameter="sqrt"/>
+            <Button Grid.Row="1" Grid.Column="4" Content="x²"  Command="{Binding UnaryCommand}" CommandParameter="pow2"/>
+            <Button Grid.Row="2" Grid.Column="4" Content="log" Command="{Binding UnaryCommand}" CommandParameter="log"/>
+            <Button Grid.Row="3" Grid.Column="4" Content="sin" Command="{Binding UnaryCommand}" CommandParameter="sin"/>
+            <Button Grid.Row="4" Grid.Column="4" Content="ctg" Command="{Binding UnaryCommand}" CommandParameter="ctg"/>
+        </Grid>
+    </Grid>
+</Window>
